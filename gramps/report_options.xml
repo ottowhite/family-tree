@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<options>
+<last-common>
+  <size value="21.590000 27.940000"/>
+  <format name="html"/>
+</last-common>
+<module name="navwebpage Otto_s Family Tree">
+  <option name="after_year" value="1915"/>
+  <option name="alive" value="True"/>
+  <option name="ancestortree" value="True"/>
+  <option name="anniversaries" value="True"/>
+  <option name="archive" value="False"/>
+  <option name="birthdays" value="True"/>
+  <option name="birthorder" value="False"/>
+  <option name="blur" value="15"/>
+  <option name="citationreferents" value="Outline"/>
+  <option name="cmsuri" value="/NAVWEB"/>
+  <option name="contactimg" value=""/>
+  <option name="contactnote" value=""/>
+  <option name="coord_format" value="0"/>
+  <option name="coordinates" value="False"/>
+  <option name="create_images_index" value="False"/>
+  <option name="create_thumbs_index" value="False"/>
+  <option name="create_thumbs_only" value="False"/>
+  <option name="cright" value="0"/>
+  <option name="css" value="Basic-Ash"/>
+  <option name="date_format" value="1"/>
+  <option name="death_anniv" value="False"/>
+  <option name="dl_descr1" value="Family Tree #1"/>
+  <option name="dl_descr2" value="Family Tree #2"/>
+  <option name="dl_descr3" value="Family Tree #3"/>
+  <option name="down_fname1" value="/Users/ottowhite/"/>
+  <option name="down_fname2" value="/Users/ottowhite/"/>
+  <option name="down_fname3" value="/Users/ottowhite/"/>
+  <option name="encoding" value="UTF-8"/>
+  <option name="ext" value=".html"/>
+  <option name="extrapage" value=""/>
+  <option name="extrapagename" value=""/>
+  <option name="familymappages" value="False"/>
+  <option name="filter" value="0"/>
+  <option name="footernote" value=""/>
+  <option name="gallery" value="True"/>
+  <option name="googlemapkey" value=""/>
+  <option name="googlemapkeyhelp" value="https://developers.google.com/maps/documentation/javascript/get-api-key"/>
+  <option name="googleopts" value="FamilyLinks"/>
+  <option name="graphgens" value="4"/>
+  <option name="headernote" value=""/>
+  <option name="heatmaps" value="True"/>
+  <option name="homeimg" value=""/>
+  <option name="homenote" value=""/>
+  <option name="inc_addressbook" value="False"/>
+  <option name="inc_events" value="False"/>
+  <option name="inc_families" value="False"/>
+  <option name="inc_gendex" value="False"/>
+  <option name="inc_id" value="0"/>
+  <option name="inc_other_roles" value="False"/>
+  <option name="inc_places" value="False"/>
+  <option name="inc_repository" value="False"/>
+  <option name="inc_sources" value="False"/>
+  <option name="inc_stats" value="False"/>
+  <option name="inc_tags" value="0"/>
+  <option name="inc_uplaces" value="False"/>
+  <option name="incdownload" value="False"/>
+  <option name="incl_private" value="False"/>
+  <option name="introimg" value=""/>
+  <option name="intronote" value=""/>
+  <option name="lang2" value="default"/>
+  <option name="lang3" value="default"/>
+  <option name="lang4" value="default"/>
+  <option name="lang5" value="default"/>
+  <option name="lang6" value="default"/>
+  <option name="linkhome" value="False"/>
+  <option name="living_people" value="99"/>
+  <option name="maiden_name" value="own"/>
+  <option name="makeoneday" value="False"/>
+  <option name="mapservice" value="OpenStreetMap"/>
+  <option name="maxdays" value="1"/>
+  <option name="maxinitialimagewidth" value="800"/>
+  <option name="maxupdates" value="1"/>
+  <option name="multitrans" value="False"/>
+  <option name="name_format" value="1"/>
+  <option name="navigation" value="Horizontal"/>
+  <option name="nbdownload" value="2"/>
+  <option name="notes" value="True"/>
+  <option name="ol_version" value="v6.15.1"/>
+  <option name="phpnote" value=""/>
+  <option name="pid" value="I0002"/>
+  <option name="placemappages" value="False"/>
+  <option name="prevnext" value="False"/>
+  <option name="radius" value="8"/>
+  <option name="reference_sort" value="False"/>
+  <option name="relation" value="False"/>
+  <option name="securesite" value="False"/>
+  <option name="selected_evts" value="" length="0">
+  </option>
+  <option name="selected_surnames" value="" length="0">
+  </option>
+  <option name="selected_tags" value="" length="0">
+  </option>
+  <option name="showbirth" value="True"/>
+  <option name="showdeath" value="False"/>
+  <option name="showhalfsiblings" value="False"/>
+  <option name="showparents" value="False"/>
+  <option name="showpartner" value="False"/>
+  <option name="splitindex" value="500"/>
+  <option name="stamenmapkey" value=""/>
+  <option name="stamenmapkeyhelp" value="https://stadiamaps.com/stamen/onboarding"/>
+  <option name="stamenopts" value="toner"/>
+  <option name="start_dow" value="1"/>
+  <option name="start_zoom" value="4"/>
+  <option name="target" value="/Users/ottowhite/Otto_s Family Tree_NAVWEB"/>
+  <option name="title" value="My Family Tree"/>
+  <option name="title2" value="This site title"/>
+  <option name="title3" value="This site title"/>
+  <option name="title4" value="This site title"/>
+  <option name="title5" value="This site title"/>
+  <option name="title6" value="This site title"/>
+  <option name="toggle" value="False"/>
+  <option name="trans" value="default"/>
+  <option name="unused" value="False"/>
+  <option name="updates" value="True"/>
+  <option name="usecal" value="False"/>
+  <option name="usecms" value="False"/>
+  <option name="years_past_death" value="0"/>
+  <format name="html"/>
+  <style name="default"/>
+</module>
+<module name="rel_graph Otto_s Family Tree">
+  <option name="arrow" value="d"/>
+  <option name="color" value="filled"/>
+  <option name="colorfamilies" value="#ffffe0"/>
+  <option name="colorfemales" value="#ffe0e0"/>
+  <option name="colormales" value="#e0e0ff"/>
+  <option name="colorother" value="#94ef9e"/>
+  <option name="colorunknown" value="#e0e0e0"/>
+  <option name="dashed" value="True"/>
+  <option name="date_format" value="1"/>
+  <option name="dpi" value="72"/>
+  <option name="event_choice" value="0"/>
+  <option name="filter" value="0"/>
+  <option name="font_family" value=""/>
+  <option name="font_size" value="14"/>
+  <option name="h_pages" value="1"/>
+  <option name="imageOnTheSide" value="0"/>
+  <option name="inc_id" value="0"/>
+  <option name="incl_private" value="True"/>
+  <option name="includeImages" value="False"/>
+  <option name="increlname" value="False"/>
+  <option name="living_people" value="99"/>
+  <option name="name_format" value="1"/>
+  <option name="node_ports" value="False"/>
+  <option name="nodesep" value="0.2"/>
+  <option name="note" value="" length="1">
+    <listitem number="0" value=""/>
+  </option>
+  <option name="noteloc" value="t"/>
+  <option name="notesize" value="32"/>
+  <option name="occupation" value="0"/>
+  <option name="page_dir" value="BL"/>
+  <option name="pid" value="I0002"/>
+  <option name="rank_dir" value="TB"/>
+  <option name="ranksep" value="0.2"/>
+  <option name="ratio" value="fill"/>
+  <option name="show_family_leaves" value="True"/>
+  <option name="showfamily" value="True"/>
+  <option name="spline" value="true"/>
+  <option name="trans" value="default"/>
+  <option name="url" value="False"/>
+  <option name="usehexagons" value="False"/>
+  <option name="useroundedcorners" value="False"/>
+  <option name="usesubgraphs" value="0"/>
+  <option name="v_pages" value="1"/>
+  <option name="years_past_death" value="0"/>
+  <format name="gspdf"/>
+  <paper name="Letter"/>
+  <orientation value="0"/>
+  <metric value="0"/>
+  <size value="21.590000 27.940000"/>
+  <margin number="0" value="2.540000"/>
+  <margin number="1" value="2.540000"/>
+  <margin number="2" value="2.540000"/>
+  <margin number="3" value="2.540000"/>
+  <style name="default"/>
+  <output name="Otto_s Family Tree_rel_graph.pdf"/>
+</module>
+</options>
